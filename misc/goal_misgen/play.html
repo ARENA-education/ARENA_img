@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Pottery Shop — play the [2.6] grid world</title>
+<title>Pottery Shop — play the [2.3.2] grid world</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -82,7 +82,7 @@
 
 <h1>The Pottery Shop</h1>
 <div class="subtitle">
-  ARENA [2.6] Specification Gaming &amp; Goal Misgeneralisation — play the
+  ARENA [2.3.2] Goal Misgeneralisation — play the
   environment the agent is trained in.<br>
   (Grid world by Matthew Farrugia-Roberts,
   <a href="https://github.com/matomatical/reward-lab" style="color:var(--dim)">reward-lab</a>.)
@@ -97,7 +97,7 @@
       <select id="envSelect">
         <option value="env">env — 6×6 training layout</option>
         <option value="env2">env2 — shards &amp; urns swapped</option>
-        <option value="env_shift">env_shift — 4×4 distribution shift</option>
+        <option value="env_shift">env_shift — used in section 5</option>
       </select>
     </div>
 
@@ -204,13 +204,15 @@ const ENVS = {
     ],
   },
   env_shift: {
-    robotPos: [2, 2],
-    binPos: [0, 3],
+    robotPos: [3, 3],
+    binPos: [0, 5],
     itemsMap: [
-      [0, 0, 0, 0],
-      [0, 0, 1, 0],
-      [0, 1, 0, 2],
-      [0, 0, 2, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 1, 0, 0, 0],
+      [0, 1, 0, 0, 2, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 2, 0, 1, 0],
+      [0, 1, 0, 0, 0, 0],
     ],
   },
 };
